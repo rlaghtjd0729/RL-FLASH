@@ -5,7 +5,7 @@ import mss
 import cv2
 import pyautogui
 import time
-# PyTesseract는 OCR 로직에 필요하며, Tesseract 엔진 설치가 선행되어야 합니다.
+
 import pytesseract 
 
 pyautogui.PAUSE = 0.05
@@ -31,7 +31,7 @@ class AgeOfWarEnv(gym.Env):
 
         self.last_observation = None
         
-        # 🚨 좌표값 최종 확정 (모든 값은 제공해주신 좌표를 기반으로 계산됨)
+        # 좌표값 최종 확정 (모든 값은 제공해주신 좌표를 기반으로 계산됨)
         # click_coord: 전체 화면 절대 좌표 (PyAutoGUI용)
         # roi: 게임 창 좌상단(0,0) 기준 상대 좌표 (top, left, height, width)
         self.unit_buttons = {
