@@ -140,7 +140,7 @@ class AgeOfWarEnv(gym.Env):
 
         reward = 0.1 # 초기 보상 설정
         
-        # 🚨 향후 과제: 보상 및 종료 조건 로직을 여기에 추가해야 합니다.
+        # 향후 과제: 보상 및 종료 조건 로직을 여기에 추가해야 합니다.
         terminated = False
         truncated = False
 
@@ -152,7 +152,7 @@ class AgeOfWarEnv(gym.Env):
         """새로운 에피소드 들어갈 때 환경 초기화"""
         super().reset(seed=seed)
 
-        # 🚨 향후 과제: 게임 시작 버튼 또는 다시 시작 버튼 클릭 로직 추가 필요
+        # 향후 과제: 게임 시작 버튼 또는 다시 시작 버튼 클릭 로직 추가 필요
         time.sleep(2) 
 
         initial_observation = self._get_observation()
@@ -172,7 +172,7 @@ class AgeOfWarEnv(gym.Env):
 
 if __name__ == '__main__':
     
-    # 🚨 최종 확정된 캡처 영역
+    # 최종 확정된 캡처 영역
     GAME_WINDOW = {
         'top': 88,    
         'left': 154,   
